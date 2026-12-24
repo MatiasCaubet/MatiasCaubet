@@ -1,43 +1,60 @@
-<img src="./perfil.svg" width="100%" alt="Matías Caubet · Backend, datos e IA agéntica">
+## Hola, soy Matías
 
-[Portfolio](https://matiascaubet.github.io/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/matias-caubet/) &nbsp; · &nbsp; [Proyectos](#proyectos)
+Cuando empecé a cursar Informática en la UNLP ya era profesor en Historia y magíster en Relaciones Internacionales. Venía trabajando con datos desde hacía varios años y en la carrera descubrí cuánto me gusta el desarrollo backend.
 
-Soy **Analista Programador Universitario** por la Universidad Nacional de La Plata y sigo cursando la Licenciatura en Informática.
+En diciembre de 2026 me recibí de **Analista Programador Universitario** en la Universidad Nacional de La Plata y sigo cursando la Licenciatura en Informática.
 
-Llegué a la informática desde la Historia y las Relaciones Internacionales. En ese recorrido descubrí cuánto me gusta el **desarrollo backend** y el **trabajo con datos**. Me interesa entender cómo trabajan las personas que van a usar un sistema y traducir esas necesidades en reglas de negocio.
+[Portfolio](https://matiascaubet.github.io/) · [LinkedIn](https://www.linkedin.com/in/matias-caubet/)
 
-En un sistema de gestión de laboratorio que desarrollamos en equipo, por ejemplo, tuvimos que resolver qué hacer cuando un paciente necesitaba repetir una extracción. El sistema debía registrar una nueva muestra, conservar el historial del estudio y evitar un segundo cobro.
+## Stack tecnológico
 
-## Cómo trabajo con inteligencia artificial
-
-**IA agéntica.** Trabajo con Claude Code y OpenCode. Documento los requerimientos y las decisiones de diseño en el repositorio para que los agentes tengan ese contexto al implementar una funcionalidad o proponer casos de prueba. Después reviso el código y verifico que contemple tanto el circuito habitual como sus excepciones.
-
-**Procesamiento del lenguaje natural.** En un proyecto de investigación de la Facultad de Informática de la UNLP colaboro en el desarrollo de un [microservicio que identifica oraciones impersonales en inglés](https://github.com/reqwithnlp-dotcom/Uso-de-NLP-AI-y-LLMs-a-textos-semiestructurados-para-mejorar-la-calidad-y-extraer-informacion/tree/main/oraciones-impersonales). El servicio analiza la estructura de cada oración con spaCy y recurre a un clasificador entrenado con un corpus propio cuando las reglas dejan el caso sin resolver.
-
-## Tecnologías que utilizo
-
-| Área | Tecnologías y herramientas |
-| --- | --- |
-| **Backend** | Java · Spring Boot · C# · ASP.NET Core · Python · Django · Django Ninja · FastAPI · Flask |
-| **Datos** | SQL · PostgreSQL · MySQL · Hibernate · Entity Framework Core · SQLAlchemy · ETL |
-| **IA y NLP** | Claude Code · OpenCode · MCP · spaCy · LLMs · Embeddings |
-| **APIs y pruebas** | REST · OpenAPI · OAuth 2.0 · JWT · Postman · pytest |
-| **Frontend** | JavaScript · TypeScript · React · Vue 3 |
-| **Herramientas** | Git · GitHub · GitLab · Docker · Docker Compose |
+<table>
+<tr>
+  <th align="left" width="145">Backend</th>
+  <td align="center" width="136"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" width="25" height="25" alt="">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/csharp/csharp-original.svg" width="25" height="25" alt="">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="25" height="25" alt=""></td>
+  <td width="555">Java y Spring Boot · C# y ASP.NET Core · Python con Django, Django Ninja, FastAPI y Flask</td>
+</tr>
+<tr>
+  <th align="left" width="145">IA agéntica</th>
+  <td align="center" width="136"><img src="https://cdn.simpleicons.org/claude/D97757" width="25" height="25" alt="">&nbsp; <img src="https://cdn.simpleicons.org/opencode/788899" width="25" height="25" alt="">&nbsp; <img src="https://cdn.simpleicons.org/modelcontextprotocol/548AA6" width="25" height="25" alt=""></td>
+  <td width="555">Claude Code · OpenCode · Model Context Protocol (MCP)</td>
+</tr>
+<tr>
+  <th align="left" width="145">Datos y NLP</th>
+  <td align="center" width="136"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" width="25" height="25" alt="">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mysql/mysql-original.svg" width="25" height="25" alt="">&nbsp; <img src="https://cdn.simpleicons.org/spacy/09A3D5" width="25" height="25" alt=""></td>
+  <td width="555">SQL · PostgreSQL · MySQL · ETL · spaCy · LLMs · Embeddings<br>Hibernate · Entity Framework Core · SQLAlchemy</td>
+</tr>
+<tr>
+  <th align="left" width="145">Frontend</th>
+  <td align="center" width="136"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="25" height="25" alt="">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="25" height="25" alt="">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vuejs/vuejs-original.svg" width="25" height="25" alt=""></td>
+  <td width="555">JavaScript · TypeScript · React · Vue 3</td>
+</tr>
+<tr>
+  <th align="left" width="145">APIs y pruebas</th>
+  <td align="center" width="136"><img src="https://cdn.simpleicons.org/swagger/73A839" width="25" height="25" alt="">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postman/postman-original.svg" width="25" height="25" alt="">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pytest/pytest-original.svg" width="25" height="25" alt=""></td>
+  <td width="555">REST · Swagger / OpenAPI · OAuth 2.0 · JWT · Postman · pytest</td>
+</tr>
+<tr>
+  <th align="left" width="145">Herramientas</th>
+  <td align="center" width="136"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="25" height="25" alt="">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/gitlab/gitlab-original.svg" width="25" height="25" alt="">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" width="25" height="25" alt=""></td>
+  <td width="555">Git · GitHub · GitLab · Docker · Docker Compose</td>
+</tr>
+</table>
 
 ## Proyectos
 
-**[Búsqueda semántica de síntomas](https://matiascaubet.github.io/#desarrollos)**  
-¿Cómo encontrar «escalofríos» si alguien escribe «chuchos de frío»? Desarrollé un buscador que primero consulta el catálogo en PostgreSQL y recurre a embeddings cuando la búsqueda por texto resulta insuficiente. En las pruebas, la cuantización permitió reducir el tamaño del modelo de **118 a 35 MB** y el tiempo de respuesta de **5–8 segundos a unos 0,5 segundos**.
+### Un buscador de síntomas
 
-**[EventHub](https://github.com/MatiasCaubet/DotNet/tree/main/EventHub)**  
-API REST para gestionar eventos y entradas. Implementé la autenticación con JWT y la persistencia en PostgreSQL con Entity Framework Core. La API está documentada con Swagger.
+En Historia podés pasar por alto una fuente porque quien la escribió usó otras palabras para referirse a lo que estás buscando. Cuando me tocó desarrollar un [buscador de síntomas](https://matiascaubet.github.io/#desarrollos), me encontré con un problema bastante parecido.
 
-**[Supermercado API](https://github.com/MatiasCaubet/SpringBoot/tree/main/supermercado)**  
-Desarrollé en Java y Spring Boot una API para gestionar productos, sucursales y ventas. Usé DTOs y mapeos explícitos para separar el modelo de datos de la información que devuelve cada consulta.
+Si un paciente dice «tengo chuchos de frío», ¿cómo hacés para que el buscador encuentre «escalofríos»?
 
-**[Sistema de gestión para un gimnasio](https://github.com/TomasMessineo/sistema-actividades-is2)**  
-En este proyecto grupal trabajé en el relevamiento de requerimientos y en el backend con Spring Boot. Implementé las clases recurrentes y las validaciones para evitar que un profesor tuviera dos clases en el mismo horario.
+Lo que más me interesó fue determinar en qué casos hacía falta recurrir al modelo. Para las coincidencias exactas, las palabras incompletas y buena parte de los errores de escritura me alcanzaba con PostgreSQL. Dejé los *embeddings* para las búsquedas que requerían interpretar el sentido de la frase. En todos los casos, el resultado tenía que estar en el catálogo.
 
-**[Notes App](https://github.com/MatiasCaubet/SpringBoot/tree/main/Note)**  
-Aplicación para organizar, etiquetar y archivar notas. Integré una API en Spring Boot con una interfaz en React y una base de datos MySQL.
+Con la cuantización reduje el tamaño del modelo de 118 a 35 MB. En las pruebas, cada consulta pasó de tardar entre 5 y 8 segundos a resolverse en medio segundo.
+
+### Otros proyectos
+
+- **[Sistema de gestión para un gimnasio](https://github.com/TomasMessineo/sistema-actividades-is2)**. Trabajé en el relevamiento de requerimientos y en el backend con Spring Boot. Me ocupé de las clases recurrentes y de evitar que a un profesor le asignaran dos clases en el mismo horario.
+- **[EventHub](https://github.com/MatiasCaubet/DotNet/tree/main/EventHub)**. Desarrollé una API en C# y .NET para gestionar eventos y entradas, con autenticación mediante JWT y persistencia en PostgreSQL.
+- **[Supermercado API](https://github.com/MatiasCaubet/SpringBoot/tree/main/supermercado)** y **[Notes App](https://github.com/MatiasCaubet/SpringBoot/tree/main/Note)**. Dos proyectos personales en Java y Spring Boot. En el primero trabajé con DTOs y en el segundo integré la API con React.
