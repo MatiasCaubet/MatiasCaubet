@@ -43,6 +43,16 @@ En diciembre de 2026 me recibí de **Analista Programador Universitario** en la 
 
 ## Proyectos
 
+### [Laboratorio Exoma](https://github.com/MatiasCaubet/Laboratorio_exoma)
+
+¿Qué pasa si hay que repetir una extracción y el paciente ya pagó el estudio?
+
+Cuando desarrollamos el sistema de gestión para un laboratorio, con tres compañeros de la UNLP, tuvimos que resolver ese problema. Separamos el estudio de las muestras y de los lotes. Así, el paciente puede sacar otro turno sin volver a pagar y el laboratorio conserva el registro de lo que ya envió.
+
+Trabajé en la reserva de turnos, las órdenes del día y los recorridos de los transportistas. También participé en el desarrollo del tablero de dirección y en la migración del almacén de datos. Usamos Django Ninja, PostgreSQL, React y TypeScript.
+
+[Cómo funciona el sistema](https://matiascaubet.github.io/#exoma) · [Logística](https://github.com/MatiasCaubet/Laboratorio_exoma/tree/main/sistema/app/logistica) · [Proceso ETL](https://github.com/MatiasCaubet/Laboratorio_exoma/blob/main/sistema/app/almacen/etl.py) · [Métricas](https://github.com/MatiasCaubet/Laboratorio_exoma/tree/main/sistema/app/metricas)
+
 ### Un buscador de síntomas
 
 En Historia podés pasar por alto una fuente porque quien la escribió usó otras palabras para referirse a lo que estás buscando. Cuando me tocó desarrollar un [buscador de síntomas](https://matiascaubet.github.io/#desarrollos), me encontré con un problema bastante parecido.
