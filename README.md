@@ -17,7 +17,7 @@ En diciembre de 2026 me recibí de **Analista Programador Universitario** en la 
 <tr>
   <th align="left" width="145">IA agéntica</th>
   <td align="center" width="136"><img src="https://cdn.simpleicons.org/claude/D97757" width="25" height="25" alt="">&nbsp; <img src="https://cdn.simpleicons.org/opencode/788899" width="25" height="25" alt="">&nbsp; <img src="https://cdn.simpleicons.org/modelcontextprotocol/548AA6" width="25" height="25" alt=""></td>
-  <td width="555">Claude Code - OpenCode - Model Context Protocol (MCP)</td>
+  <td width="555">Claude Code - Codex - OpenCode - Model Context Protocol (MCP)</td>
 </tr>
 <tr>
   <th align="left" width="145">Datos y NLP</th>
@@ -37,7 +37,7 @@ En diciembre de 2026 me recibí de **Analista Programador Universitario** en la 
 <tr>
   <th align="left" width="145">Herramientas</th>
   <td align="center" width="136"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="25" height="25" alt="">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/gitlab/gitlab-original.svg" width="25" height="25" alt="">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" width="25" height="25" alt=""></td>
-  <td width="555">Git - GitHub - GitLab - Docker - Docker Compose</td>
+  <td width="555">Linux - Bash - Git - GitHub - GitLab - Docker - Docker Compose</td>
 </tr>
 </table>
 
