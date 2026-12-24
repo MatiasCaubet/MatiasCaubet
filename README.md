@@ -12,32 +12,32 @@ En diciembre de 2026 me recibí de **Analista Programador Universitario** en la 
 <tr>
   <th align="left" width="145">Backend</th>
   <td align="center" width="136"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" width="25" height="25" alt="">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/csharp/csharp-original.svg" width="25" height="25" alt="">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="25" height="25" alt=""></td>
-  <td width="555">Java y Spring Boot · C# y ASP.NET Core · Python con Django, Django Ninja, FastAPI y Flask</td>
+  <td width="555">Java y Spring Boot - C# y ASP.NET Core - Python con Django, Django Ninja, FastAPI y Flask</td>
 </tr>
 <tr>
   <th align="left" width="145">IA agéntica</th>
   <td align="center" width="136"><img src="https://cdn.simpleicons.org/claude/D97757" width="25" height="25" alt="">&nbsp; <img src="https://cdn.simpleicons.org/opencode/788899" width="25" height="25" alt="">&nbsp; <img src="https://cdn.simpleicons.org/modelcontextprotocol/548AA6" width="25" height="25" alt=""></td>
-  <td width="555">Claude Code · OpenCode · Model Context Protocol (MCP)</td>
+  <td width="555">Claude Code - OpenCode - Model Context Protocol (MCP)</td>
 </tr>
 <tr>
   <th align="left" width="145">Datos y NLP</th>
   <td align="center" width="136"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" width="25" height="25" alt="">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mysql/mysql-original.svg" width="25" height="25" alt="">&nbsp; <img src="https://cdn.simpleicons.org/spacy/09A3D5" width="25" height="25" alt=""></td>
-  <td width="555">SQL · PostgreSQL · MySQL · ETL · spaCy · LLMs · Embeddings<br>Hibernate · Entity Framework Core · SQLAlchemy</td>
+  <td width="555">SQL - PostgreSQL - MySQL - ETL - spaCy - LLMs - Embeddings<br>Hibernate - Entity Framework Core - SQLAlchemy</td>
 </tr>
 <tr>
   <th align="left" width="145">Frontend</th>
   <td align="center" width="136"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="25" height="25" alt="">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="25" height="25" alt="">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vuejs/vuejs-original.svg" width="25" height="25" alt=""></td>
-  <td width="555">JavaScript · TypeScript · React · Vue 3</td>
+  <td width="555">JavaScript - TypeScript - React - Vue 3</td>
 </tr>
 <tr>
   <th align="left" width="145">APIs y pruebas</th>
   <td align="center" width="136"><img src="https://cdn.simpleicons.org/swagger/73A839" width="25" height="25" alt="">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postman/postman-original.svg" width="25" height="25" alt="">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pytest/pytest-original.svg" width="25" height="25" alt=""></td>
-  <td width="555">REST · Swagger / OpenAPI · OAuth 2.0 · JWT · Postman · pytest</td>
+  <td width="555">REST - Swagger / OpenAPI - OAuth 2.0 - JWT - Postman - pytest</td>
 </tr>
 <tr>
   <th align="left" width="145">Herramientas</th>
   <td align="center" width="136"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="25" height="25" alt="">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/gitlab/gitlab-original.svg" width="25" height="25" alt="">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" width="25" height="25" alt=""></td>
-  <td width="555">Git · GitHub · GitLab · Docker · Docker Compose</td>
+  <td width="555">Git - GitHub - GitLab - Docker - Docker Compose</td>
 </tr>
 </table>
 
