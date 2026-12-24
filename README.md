@@ -1,4 +1,4 @@
-## Hola, soy Matías
+## Hola! soy Matías
 
 Cuando empecé a cursar Informática en la UNLP ya era profesor en Historia y magíster en Relaciones Internacionales. Venía trabajando con datos desde hacía varios años y en la carrera descubrí cuánto me gusta el desarrollo backend.
 
